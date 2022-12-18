@@ -1,8 +1,12 @@
 Sometimes it is useful to find public free available streams on the internet, to be able to test this node.  For example in case you don't have a camera yet, and you want to start playing with this node anyway.
 
+***ATTENTION!!!***: some of these streams are from private camera's from people or companies that are NOT aware their camera being exposed to the internet.  Please don't make (ab)use of such streams!!!  Everybody has the right to have its privacy!!!
+
 You will find a lot of webpages, offering free MJPEG stream url links.  However those lists are not maintained, and the links will be broken.  Because the camera's have been removed, or are not public accessible anymore.
 
-Using the following steps, you can find such free streams:
+Note that there are also similar websites that show M3U8 streams for showing live camera's, which could be used to test the MP4frag nodes in Node-RED.
+
+Using the following steps, you can find such free MJPEG streams:
 
 1. Navigate to [http://www.opentopia.com/webcam](http://www.opentopia.com/webcam) and find a stream that you like.
 
