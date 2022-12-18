@@ -6,6 +6,8 @@ Using the following steps, you can find such free streams:
 
 1. Navigate to [http://www.opentopia.com/webcam](http://www.opentopia.com/webcam) and find a stream that you like.
 
+   Note that this will probably also work on other websites that offer free camera streams (like e.g. [insecam.org](http://www.insecam.org/), ...), but I haven't tested those...
+
 2. Start an mjpeg stream to that selected camera, by selecting ***"live feed"*** in the dropdown:
 
    ![image](https://user-images.githubusercontent.com/14224149/208250162-13893bef-fff9-464c-800a-a910be2ca7ce.png)
